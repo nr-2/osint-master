@@ -1,0 +1,22 @@
+Generated: 2026-06-18 12:42:42 UTC
+=== OSINT Report: IP Address ===
+Query: 8.8.8.8
+ISP:          N/A
+City:         N/A
+Country:      N/A
+ASN:          N/A
+Reverse DNS:  dns.google
+API error:    timed out
+
+RDAP registration:
+  Network: GOGL (NET-8-8-8-0-2)
+  Range:   8.8.8.0 - 8.8.8.255
+  Events:
+    - last changed: 2023-12-28T17:24:56-05:00
+    - registration: 2023-12-28T17:24:33-05:00
+
+Historical abuse/reputation:
+  Set OSINTMASTER_ABUSEIPDB_KEY to enable historical abuse reports.
+
+Status: success
+IP validated but API lookup failed: timed out RDAP registration data retrieved. Historical abuse data requires OSINTMASTER_ABUSEIPDB_KEY.

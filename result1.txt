@@ -1,0 +1,30 @@
+Generated: 2026-06-18 12:28:19 UTC
+=== OSINT Report: Full Name ===
+Query: Jane Doe
+First name: Jane
+Last name:  Doe
+
+Public profile match:
+  Source: Wikidata
+  Label: Jane Doe
+  Description: 2013 single by Minami Takahashi
+  URL: https://www.wikidata.org/wiki/Q6799859
+
+Contact details:
+  Phone numbers: None found from public/authorized sources
+  Addresses: None found from public/authorized sources
+  Official websites: None found
+
+Social profiles:
+  None verified automatically
+
+Manual social search leads:
+  - LinkedIn: https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Jane%20Doe%22
+  - Facebook: https://www.google.com/search?q=site%3Afacebook.com+%22Jane%20Doe%22
+  - Twitter/X: https://www.google.com/search?q=site%3Ax.com+%22Jane%20Doe%22
+  - Instagram: https://www.google.com/search?q=site%3Ainstagram.com+%22Jane%20Doe%22
+  - GitHub: https://github.com/search?q=%22Jane%20Doe%22&type=users
+Note: Full-name enrichment uses public Wikidata records, manual social search links, and optional consented local records from OSINTMASTER_NAME_RECORDS. Private phone/address scraping is intentionally not performed.
+
+Status: success
+Parsed name into 2 part(s). Found 0 public or authorized enrichment item(s).

@@ -1,0 +1,23 @@
+[
+  {
+    "full_name": "Jane Doe",
+    "phone_numbers": [
+      "+1234567890"
+    ],
+    "addresses": [
+      "Address123, City, Country"
+    ],
+    "social_profiles": [
+      {
+        "platform": "LinkedIn",
+        "url": "https://www.linkedin.com/in/jane-doe",
+        "source": "authorized_local_records"
+      },
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/jane.doe",
+        "source": "authorized_local_records"
+      }
+    ]
+  }
+]
